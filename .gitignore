@@ -1,0 +1,11 @@
+# SBA data files (download them from https://data.sba.gov/dataset/ppp-foia)
+*.csv
+!results/*.csv
+!results_reconstructed/*.csv
+
+# Caches and Python files
+cache/
+*.pkl
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
