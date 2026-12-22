@@ -1,0 +1,687 @@
+{
+ "borrowers_with_two_loans": 2022502,
+ "different_location_number": 525678,
+ "with_a_lender_risk_measure": 2004374,
+ "same_name_new_number": 82855,
+ "dominant_destinations": {
+  "pairs": 70,
+  "borrowers": 174774,
+  "largest": [
+   [
+    "celtic bank",
+    "square capital",
+    40825,
+    52292
+   ],
+   [
+    "fountainhead sbf",
+    "benworth capital",
+    28396,
+    54655
+   ],
+   [
+    "harvest small business finance",
+    "bsd capital",
+    21768,
+    34528
+   ],
+   [
+    "benworth capital",
+    "bsd capital",
+    18769,
+    37494
+   ],
+   [
+    "kabbage",
+    "customers bank",
+    15292,
+    25809
+   ],
+   [
+    "customers bank",
+    "leader bank",
+    11337,
+    21606
+   ],
+   [
+    "readycap lending",
+    "texas bank",
+    4127,
+    6692
+   ],
+   [
+    "iberiabank division first horizon bank",
+    "first horizon bank",
+    3982,
+    4206
+   ],
+   [
+    "intuit financing",
+    "cross river bank",
+    3198,
+    4442
+   ],
+   [
+    "renasant bank",
+    "itria ventures",
+    2189,
+    2607
+   ],
+   [
+    "american lending center",
+    "enterprise center capital",
+    2010,
+    2248
+   ],
+   [
+    "mbe capital partners",
+    "enterprise center capital",
+    1768,
+    3046
+   ],
+   [
+    "liberty sbf holdings",
+    "state bank texas",
+    1746,
+    2225
+   ],
+   [
+    "wilmington savings fund society",
+    "northeast bank",
+    1738,
+    1909
+   ],
+   [
+    "berkshire bank",
+    "northeast bank",
+    1497,
+    1717
+   ],
+   [
+    "amur equipment finance",
+    "enterprise center capital",
+    1418,
+    1903
+   ],
+   [
+    "idaho first bank",
+    "a10capital",
+    1411,
+    1502
+   ],
+   [
+    "webster bank",
+    "northeast bank",
+    1052,
+    1372
+   ],
+   [
+    "pacific premier bank",
+    "northeast bank",
+    902,
+    1276
+   ],
+   [
+    "dreamspring",
+    "benworth capital",
+    794,
+    1399
+   ],
+   [
+    "stearns bank",
+    "northeast bank",
+    775,
+    1042
+   ],
+   [
+    "investors bank division citizens bank",
+    "northeast bank",
+    751,
+    837
+   ],
+   [
+    "peapack gladstone bank",
+    "northeast bank",
+    740,
+    822
+   ],
+   [
+    "flagstar bank",
+    "northeast bank",
+    723,
+    869
+   ],
+   [
+    "cadence bank",
+    "customers bank",
+    632,
+    1216
+   ]
+  ]
+ },
+ "movers": 437927,
+ "stayers": 1566447,
+ "forced": 26742,
+ "same_address": 269973,
+ "schedule_c": 264142,
+ "risk_sd_movers": 9.73530204608714,
+ "abs_move_mean": 8.054665745749084,
+ "lenders_that_stopped": {
+  "n": 25,
+  "largest": [
+   [
+    "intuit financing",
+    4442,
+    18558,
+    0
+   ],
+   [
+    "iberiabank division first horizon bank",
+    4206,
+    15109,
+    0
+   ],
+   [
+    "fundbox",
+    2958,
+    13505,
+    0
+   ],
+   [
+    "renasant bank",
+    2607,
+    11400,
+    0
+   ],
+   [
+    "american express bank",
+    2019,
+    6954,
+    0
+   ],
+   [
+    "wilmington savings fund society",
+    1909,
+    5569,
+    0
+   ],
+   [
+    "berkshire bank",
+    1717,
+    5107,
+    0
+   ],
+   [
+    "pacific premier bank",
+    1276,
+    3853,
+    0
+   ],
+   [
+    "stearns bank",
+    1042,
+    2585,
+    0
+   ],
+   [
+    "investors bank division citizens bank",
+    837,
+    2055,
+    0
+   ],
+   [
+    "bryn mawr trust division",
+    678,
+    1871,
+    0
+   ],
+   [
+    "bcb community bank",
+    427,
+    1079,
+    0
+   ],
+   [
+    "first security bank missoula division",
+    352,
+    1312,
+    0
+   ],
+   [
+    "bethpage fcu",
+    288,
+    852,
+    0
+   ],
+   [
+    "southern first bank",
+    261,
+    853,
+    0
+   ],
+   [
+    "kearny bank",
+    261,
+    950,
+    0
+   ],
+   [
+    "finwise bank",
+    243,
+    699,
+    0
+   ],
+   [
+    "onewest bank division first citizens bank and trust",
+    232,
+    840,
+    0
+   ],
+   [
+    "rogue cu",
+    185,
+    793,
+    0
+   ],
+   [
+    "reliant bank division united community bank",
+    172,
+    895,
+    0
+   ]
+  ]
+ },
+ "leave_out": {
+  "benworth capital": {
+   "b": 0.18439982822483628,
+   "se": 0.03655024991419396,
+   "n": 360230
+  },
+  "bsd capital": {
+   "b": 0.16563744970942032,
+   "se": 0.027227963631864374,
+   "n": 375367
+  },
+  "fountainhead sbf": {
+   "b": 0.1796246636083253,
+   "se": 0.027989330407022416,
+   "n": 377276
+  },
+  "customers bank": {
+   "b": 0.160914985295076,
+   "se": 0.026570426163427734,
+   "n": 383638
+  },
+  "celtic bank": {
+   "b": 0.16842461656706842,
+   "se": 0.02531866178046008,
+   "n": 385587
+  },
+  "cross river bank": {
+   "b": 0.14785218119345567,
+   "se": 0.021533374441526806,
+   "n": 390285
+  },
+  "capital plus financial": {
+   "b": 0.13981439742165605,
+   "se": 0.04434643841165422,
+   "n": 390728
+  },
+  "square capital": {
+   "b": 0.17033562466875818,
+   "se": 0.02616769486716822,
+   "n": 396866
+  },
+  "harvest small business finance": {
+   "b": 0.20287021665822044,
+   "se": 0.02552122972716164,
+   "n": 399024
+  },
+  "itria ventures": {
+   "b": 0.15824281633379655,
+   "se": 0.02580101729149996,
+   "n": 407136
+  },
+  "kabbage": {
+   "b": 0.15588689337246453,
+   "se": 0.024720082336273343,
+   "n": 411107
+  },
+  "northeast bank": {
+   "b": 0.16342244638194223,
+   "se": 0.025987414494330327,
+   "n": 420850
+  },
+  "leader bank": {
+   "b": 0.16019242616575097,
+   "se": 0.025263311648168578,
+   "n": 420962
+  },
+  "readycap lending": {
+   "b": 0.16579359634192478,
+   "se": 0.026719438038633678,
+   "n": 424191
+  },
+  "jpmorgan chase bank": {
+   "b": 0.1650244544412647,
+   "se": 0.026000943568389695,
+   "n": 425575
+  }
+ },
+ "regressions": {
+  "all_movers": {
+   "same_borrower": {
+    "b": 0.16265487597912784,
+    "se": 0.02589708887600213,
+    "n": 437925
+   },
+   "across_borrowers": {
+    "b": 0.38875296232195156,
+    "se": 0.044977726019897794,
+    "n": 875853
+   },
+   "own_and_other": {
+    "b": 0.3403535500927606,
+    "se": 0.06759770333637133,
+    "n": 875853,
+    "other": [
+     0.20997103020243008,
+     0.05924824112054434
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.26705609012376813,
+    "se": 0.06132976330896176,
+    "n": 437435
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.21407888585588494,
+    "se": 0.08792150163224247,
+    "n": 437572
+   }
+  },
+  "schedule_c": {
+   "same_borrower": {
+    "b": 0.16065628124479298,
+    "se": 0.024476587283321992,
+    "n": 264142
+   },
+   "across_borrowers": {
+    "b": 0.426765806911835,
+    "se": 0.04854386641983681,
+    "n": 528284
+   },
+   "own_and_other": {
+    "b": 0.37640384476838873,
+    "se": 0.07148141949726748,
+    "n": 528284,
+    "other": [
+     0.24357011249134486,
+     0.06002375746461114
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.31892692855308985,
+    "se": 0.05578703094233165,
+    "n": 263423
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.262437694006862,
+    "se": 0.10006734600595062,
+    "n": 263487
+   }
+  },
+  "other_forms": {
+   "same_borrower": {
+    "b": 0.18696376396630032,
+    "se": 0.04608027739501549,
+    "n": 173783
+   },
+   "across_borrowers": {
+    "b": 0.27426730222038426,
+    "se": 0.04829611996281723,
+    "n": 347569
+   },
+   "own_and_other": {
+    "b": 0.2538469279373634,
+    "se": 0.04736104655037036,
+    "n": 347569,
+    "other": [
+     0.09147608264525003,
+     0.025666954940029633
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.061372726571988806,
+    "se": 0.01749363108766583,
+    "n": 173258
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.03923302958455318,
+    "se": 0.032516220157668044,
+    "n": 173385
+   }
+  },
+  "to_riskier": {
+   "same_borrower": {
+    "b": 0.17980878540344608,
+    "se": 0.07409117332420304,
+    "n": 170977
+   },
+   "across_borrowers": {
+    "b": 0.33476808237487155,
+    "se": 0.048536020822972994,
+    "n": 341957
+   },
+   "own_and_other": {
+    "b": 0.3049114237101334,
+    "se": 0.05024090631454065,
+    "n": 341957,
+    "other": [
+     0.08011153611225462,
+     0.04282648226692419
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.07594014864499395,
+    "se": 0.037582519908498264,
+    "n": 170391
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.11441253759754691,
+    "se": 0.06409834603130034,
+    "n": 170431
+   }
+  },
+  "to_safer": {
+   "same_borrower": {
+    "b": 0.19133224965064782,
+    "se": 0.0352844968839591,
+    "n": 266947
+   },
+   "across_borrowers": {
+    "b": 0.44323087043114867,
+    "se": 0.053466261130500486,
+    "n": 533896
+   },
+   "own_and_other": {
+    "b": 0.35342311261306025,
+    "se": 0.08894325254198283,
+    "n": 533896,
+    "other": [
+     0.28014057828673905,
+     0.08741219566006588
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.40437357071395413,
+    "se": 0.08604288280972922,
+    "n": 266392
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.17753612354717133,
+    "se": 0.11287755084289508,
+    "n": 266535
+   }
+  },
+  "same_address": {
+   "same_borrower": {
+    "b": 0.13957968336023982,
+    "se": 0.021626979593928716,
+    "n": 269971
+   },
+   "across_borrowers": {
+    "b": 0.4106748189199827,
+    "se": 0.051637516608339276,
+    "n": 539945
+   },
+   "own_and_other": {
+    "b": 0.36256479143851195,
+    "se": 0.07539553225867084,
+    "n": 539945,
+    "other": [
+     0.24218389657258352,
+     0.06372018724311866
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.32133224548274514,
+    "se": 0.06094870291740292,
+    "n": 269365
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.2718361713630217,
+    "se": 0.09956559116602173,
+    "n": 269472
+   }
+  },
+  "without_dominant_destinations": {
+   "same_borrower": {
+    "b": 0.1946444959203901,
+    "se": 0.028432726763581162,
+    "n": 263151
+   },
+   "across_borrowers": {
+    "b": 0.30171292716383824,
+    "se": 0.04857058641727395,
+    "n": 526305
+   },
+   "own_and_other": {
+    "b": 0.31156990443306315,
+    "se": 0.06894983450446021,
+    "n": 526305,
+    "other": [
+     0.17381016521018552,
+     0.05298757715877152
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.1912180032924079,
+    "se": 0.051334221704899,
+    "n": 262659
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.10197691430517662,
+    "se": 0.034072792929252485,
+    "n": 262798
+   }
+  },
+  "dominant_destinations_only": {
+   "same_borrower": {
+    "b": 0.03525357005162477,
+    "se": 0.04304720952448865,
+    "n": 174774
+   },
+   "across_borrowers": {
+    "b": 0.4073332565405819,
+    "se": 0.03074189294928107,
+    "n": 349548
+   },
+   "own_and_other": {
+    "b": 0.28835312943923747,
+    "se": 0.05459311884428635,
+    "n": 349548,
+    "other": [
+     0.21011224164403844,
+     0.06984741619445191
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": null,
+    "se": null,
+    "n": 174774
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.6038653523146749,
+    "se": 0.08550659932876808,
+    "n": 174774
+   }
+  },
+  "first_lender_stopped": {
+   "same_borrower": {
+    "b": 0.31113024990159743,
+    "se": 0.10023734018520339,
+    "n": 26742
+   },
+   "across_borrowers": {
+    "b": 0.4995792107481688,
+    "se": 0.1276205765102882,
+    "n": 53484
+   },
+   "own_and_other": {
+    "b": 0.48554649629140156,
+    "se": 0.11938658111833214,
+    "n": 53484,
+    "other": [
+     0.13280090886813112,
+     0.05328894801383499
+    ]
+   },
+   "next_lender_on_first_loan": {
+    "b": 0.04231823351307963,
+    "se": 0.019294758787355686,
+    "n": 26742
+   },
+   "first_lender_on_second_loan": {
+    "b": 0.5132484966107534,
+    "se": 0.25113201326646767,
+    "n": 26329
+   }
+  },
+  "second_loan_given_first_repaid": {
+   "b": {
+    "b": 0.21344527821078535,
+    "se": 0.025831885560468934,
+    "n": 413959
+   }
+  },
+  "raw_lender_rates": {
+   "same_borrower": {
+    "b": 0.13257586059174675,
+    "se": 0.02113567121500597,
+    "n": 437925
+   }
+  },
+  "no_controls": {
+   "same_borrower": {
+    "b": 0.1208318627454777,
+    "se": 0.03154930279024249,
+    "n": 437927
+   }
+  },
+  "griffin_list_switch": {
+   "same_borrower": {
+    "b": -1.4969495216314395,
+    "se": 0.6263596494457566,
+    "n": 437925
+   }
+  },
+  "wider_list_switch": {
+   "same_borrower": {
+    "b": 0.8141859263409245,
+    "se": 0.5854985373828506,
+    "n": 437925
+   }
+  }
+ }
+}
