@@ -1,0 +1,3 @@
+draw,n,resolved,paid,chargeoff,active,forgiven_any,amount,chargeoff_rate,paid_rate,forgiven_any_rate,active_share,avg_amount
+First draw,8612565,8369970,7913484,456486,242595,7870577,584980985962.9401,0.0545,0.9455,0.9138,0.0282,67922.0
+Second draw,2855734,2799663,2693342,106321,56071,2694258,207622766329.7,0.038,0.962,0.9435,0.0196,72704.0

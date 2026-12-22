@@ -1,0 +1,20 @@
+,odds_ratio,ci_low,ci_high,p_value
+log_amount,1.0101,0.9831,1.0377,0.4679
+log_jobs,0.9958,0.9507,1.0431,0.8595
+payroll_share,1.3563,1.0186,1.8058,0.0369
+cap_20833,1.5984,1.5243,1.6761,0.0
+round_1000,1.3965,1.2918,1.5096,0.0
+second_draw,0.7276,0.6939,0.763,0.0
+year2021,1.2283,1.1643,1.2957,0.0
+rural,0.6661,0.6257,0.709,0.0
+lmi_area,1.2833,1.2377,1.3305,0.0
+fintech,4.5171,4.2725,4.7756,0.0
+bt_Independent Contractors,1.7308,1.5717,1.9061,0.0
+bt_Limited  Liability Company(LLC),1.3477,1.2384,1.4666,0.0
+bt_Non-Profit Organization,0.4039,0.2906,0.5615,0.0
+bt_Other,0.8023,0.5926,1.0863,0.1542
+bt_Partnership,0.7508,0.5322,1.0591,0.1025
+bt_Self-Employed Individuals,2.8961,2.6446,3.1715,0.0
+bt_Single Member LLC,1.6074,1.302,1.9845,0.0
+bt_Sole Proprietorship,2.0121,1.8498,2.1886,0.0
+bt_Subchapter S Corporation,0.6993,0.6158,0.7941,0.0

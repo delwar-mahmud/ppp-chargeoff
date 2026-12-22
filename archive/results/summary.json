@@ -1,0 +1,181 @@
+{
+ "data_files": [
+  "public_150k_plus_230930.csv",
+  "public_up_to_150k_1_230930.csv",
+  "public_up_to_150k_2_230930.csv",
+  "public_up_to_150k_3_230930.csv",
+  "public_up_to_150k_4_230930.csv",
+  "public_up_to_150k_5_230930.csv",
+  "public_up_to_150k_6_230930.csv",
+  "public_up_to_150k_7_230930.csv",
+  "public_up_to_150k_8_230930.csv",
+  "public_up_to_150k_9_230930.csv",
+  "public_up_to_150k_10_230930.csv",
+  "public_up_to_150k_11_230930.csv",
+  "public_up_to_150k_12_230930.csv"
+ ],
+ "fintech_list_version": "griffin2023-v1",
+ "software": {
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1",
+  "statsmodels": "0.15.0",
+  "matplotlib": "3.10.0"
+ },
+ "loans_total": 11468299,
+ "resolved_loan_amount": {
+  "n": 11169633,
+  "mean": 69564.93,
+  "median": 20708.75,
+  "measure": "CurrentApprovalAmount, resolved loans"
+ },
+ "status_by_forgiveness_amount": {
+  "Charged Off | has_forgiveness_amount=False": 547258,
+  "Charged Off | has_forgiveness_amount=True": 15549,
+  "Exemption 4 | has_forgiveness_amount=False": 263884,
+  "Exemption 4 | has_forgiveness_amount=True": 34782,
+  "Paid in Full | has_forgiveness_amount=False": 92322,
+  "Paid in Full | has_forgiveness_amount=True": 10514504
+ },
+ "model_sample": {
+  "resolved_loans": 1116850,
+  "chargeoff_rate": 0.0499,
+  "sample_fraction": 0.1,
+  "seed": 42
+ },
+ "models": {
+  "majority_class_accuracy": 0.9501,
+  "logit_random_split": {
+   "n": 335055,
+   "base_rate": 0.0499,
+   "roc_auc": 0.8002,
+   "pr_auc": 0.1591,
+   "brier": 0.0443,
+   "recall_top5pct": 0.2023,
+   "precision_top5pct": 0.2018,
+   "recall_top10pct": 0.3588,
+   "precision_top10pct": 0.179
+  },
+  "gbm_random_split": {
+   "n": 335055,
+   "base_rate": 0.0499,
+   "roc_auc": 0.865,
+   "pr_auc": 0.2736,
+   "brier": 0.0407,
+   "recall_top5pct": 0.3253,
+   "precision_top5pct": 0.3245,
+   "recall_top10pct": 0.5218,
+   "precision_top10pct": 0.2602
+  },
+  "gbm_without_lender_features": {
+   "n": 335055,
+   "base_rate": 0.0499,
+   "roc_auc": 0.8269,
+   "pr_auc": 0.2309,
+   "brier": 0.0423,
+   "recall_top5pct": 0.2911,
+   "precision_top5pct": 0.2904,
+   "recall_top10pct": 0.4602,
+   "precision_top10pct": 0.2295
+  },
+  "gbm_train2020_test2021": {
+   "n": 609602,
+   "base_rate": 0.0707,
+   "roc_auc": 0.7586,
+   "pr_auc": 0.1658,
+   "brier": 0.0636,
+   "recall_top5pct": 0.1483,
+   "precision_top5pct": 0.2097,
+   "recall_top10pct": 0.2776,
+   "precision_top10pct": 0.1962
+  },
+  "gbm_permutation_auc_drop": {
+   "lender_top40": 0.1291,
+   "business_type": 0.0271,
+   "naics2": 0.01,
+   "fintech": 0.0097,
+   "log_amount": 0.0096,
+   "state": 0.0093,
+   "log_amount_per_job": 0.0091,
+   "year2021": 0.0066,
+   "second_draw": 0.0061,
+   "payroll_share": 0.003,
+   "business_age": 0.002,
+   "lmi_area": 0.0019,
+   "rural": 0.0015,
+   "log_jobs": 0.0011,
+   "round_1000": 0.0005,
+   "cap_20833": 0.0002,
+   "jobs_missing": 0.0
+  },
+  "dissertation_replication": {
+   "upsample_before_split": {
+    "accuracy": 0.7132,
+    "roc_auc": 0.7892,
+    "test_rows_copied_from_train": 0.4996
+   },
+   "split_then_upsample_train_only": {
+    "accuracy": 0.6494,
+    "roc_auc": 0.7721,
+    "majority_class_accuracy": 0.9502
+   }
+  }
+ },
+ "logit": {
+  "n": 300000,
+  "pseudo_r2": 0.1386,
+  "fintech_flag": "fintech",
+  "converged": true,
+  "pooled_states": [
+   "AK",
+   "AS",
+   "GU",
+   "HI",
+   "ID",
+   "ME",
+   "MP",
+   "MT",
+   "ND",
+   "PR",
+   "SD",
+   "Unknown",
+   "VI",
+   "VT",
+   "WY"
+  ],
+  "fintech_odds_ratio": 2.2134,
+  "fintech_ci": [
+   2.1086,
+   2.3234
+  ]
+ },
+ "logit_extended_fintech": {
+  "n": 300000,
+  "pseudo_r2": 0.158,
+  "fintech_flag": "fintech_ext",
+  "converged": true,
+  "pooled_states": [
+   "AK",
+   "AS",
+   "GU",
+   "HI",
+   "ID",
+   "ME",
+   "MP",
+   "MT",
+   "ND",
+   "PR",
+   "SD",
+   "Unknown",
+   "VI",
+   "VT",
+   "WY"
+  ],
+  "fintech_odds_ratio": 4.5171,
+  "fintech_ci": [
+   4.2725,
+   4.7756
+  ]
+ }
+}
