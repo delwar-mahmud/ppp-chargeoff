@@ -1,10 +1,17 @@
 # SBA data files (download them from https://data.sba.gov/dataset/ppp-foia)
 *.csv
 !results/*.csv
-!results_reconstructed/*.csv
+!results_2023_release/*.csv
+!archive/results/*.csv
+!archive/results_reconstructed/*.csv
 
 # Caches and Python files
 cache/
+work/
+test_work/
+test_out/
+test_data*/
+*.parquet
 *.pkl
 __pycache__/
 *.pyc
