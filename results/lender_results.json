@@ -1,0 +1,191 @@
+{
+ "lenders": {
+  "n_ge_1000": 1153,
+  "all": {
+   "k": 1153,
+   "raw_p10_p50_p90": [
+    0.0,
+    0.21008403361344538,
+    2.0348837209302326
+   ],
+   "adj_p10_p50_p90": [
+    -0.932549361813046,
+    1.6044489830643647,
+    4.020312830356661
+   ],
+   "raw_min_max": [
+    0.0,
+    25.241591692859778
+   ]
+  },
+  "fintech": {
+   "k": 23,
+   "raw_p10_p50_p90": [
+    1.8608313647478139,
+    9.278606965174129,
+    20.302024500477167
+   ],
+   "adj_p10_p50_p90": [
+    3.4304881713317625,
+    6.456393343419904,
+    18.984950545105473
+   ],
+   "raw_min_max": [
+    0.0,
+    25.241591692859778
+   ]
+  },
+  "other": {
+   "k": 1130,
+   "raw_p10_p50_p90": [
+    0.0,
+    0.19952838744785054,
+    1.6450320033498833
+   ],
+   "adj_p10_p50_p90": [
+    -0.9334982157587488,
+    1.5655111328283162,
+    3.859455671450995
+   ],
+   "raw_min_max": [
+    0.0,
+    23.478732603919926
+   ]
+  },
+  "top5_by_chargeoffs": {
+   "loans": 0.17336835316658702,
+   "chargeoffs": 0.5166498454992621,
+   "co_dollars": 0.37001362756617656,
+   "names": null
+  },
+  "top10_by_chargeoffs": {
+   "loans": 0.265712616052169,
+   "chargeoffs": 0.766628462659341,
+   "co_dollars": 0.5583832894718564,
+   "names": [
+    "Harvest Small Business Finance, LLC",
+    "Cross River Bank",
+    "Benworth Capital",
+    "Capital Plus Financial, LLC",
+    "Prestamos CDFI, LLC",
+    "BSD Capital, LLC dba Lendistry",
+    "Fountainhead SBF LLC",
+    "Kabbage, Inc.",
+    "Customers Bank",
+    "Itria Ventures LLC"
+   ]
+  },
+  "top20_by_chargeoffs": {
+   "loans": 0.42481428422618006,
+   "chargeoffs": 0.8655742497733419,
+   "co_dollars": 0.7442232987433806,
+   "names": null
+  }
+ },
+ "kitagawa": {
+  "2020_to_2021_lender": {
+   "rate0": 2.5611398751007477,
+   "rate1": 8.257444924327427,
+   "change": 5.696305049226679,
+   "within": 2.4753667479869077,
+   "between": 3.2209383012397717,
+   "share_loans_in_cells_seen_once": 0.08007302296318988,
+   "cells": 5625
+  },
+  "2020_to_2021_legal_form": {
+   "rate0": 2.5611398751007477,
+   "rate1": 8.257444924327425,
+   "change": 5.696305049226678,
+   "within": 2.670127580155587,
+   "between": 3.0261774690710905,
+   "share_loans_in_cells_seen_once": 0.0,
+   "cells": 11
+  },
+  "2020_to_2021_lender_and_legal_form": {
+   "rate0": 2.5611398751007486,
+   "rate1": 8.257444924327425,
+   "change": 5.696305049226677,
+   "within": 2.0960364273617493,
+   "between": 3.6002686218649274,
+   "share_loans_in_cells_seen_once": 0.09099763580586355,
+   "cells": 51660
+  },
+  "rule_schedc_lender": {
+   "rate0": 6.502190995063597,
+   "rate1": 14.475347118847075,
+   "change": 7.973156123783479,
+   "within": 3.5999533225832874,
+   "between": 4.373202801200192,
+   "share_loans_in_cells_seen_once": 0.0048038520046365454,
+   "cells": 5090
+  },
+  "schedc_vs_corporations_lender": {
+   "rate0": 1.4168288698662204,
+   "rate1": 10.469213468821028,
+   "change": 9.05238459895481,
+   "within": 4.60633288212382,
+   "between": 4.446051716830988,
+   "share_loans_in_cells_seen_once": 0.00010976336134855542,
+   "cells": 5602
+  },
+  "schedc_vs_corporations_lender_month": {
+   "rate0": 1.4168288698662201,
+   "rate1": 10.46921346882103,
+   "change": 9.05238459895481,
+   "within": 3.6169567340581117,
+   "between": 5.435427864896698,
+   "share_loans_in_cells_seen_once": 0.009208767522794325,
+   "cells": 46484
+  }
+ },
+ "logit_griffin": {
+  "n": 11299115,
+  "pr2": 0.19027245068638787,
+  "iters": 8,
+  "last_step": 1.0455060300210511e-12,
+  "or": 1.9570083104877798,
+  "ci": [
+   1.0858851534378395,
+   3.526967391710888
+  ],
+  "pooled_states": [
+   "FI",
+   "AE",
+   "Unknown",
+   "GU",
+   "AS",
+   "AP",
+   "MP",
+   "NA"
+  ],
+  "dropped_months": [
+   "2021-07",
+   "2020-12"
+  ]
+ },
+ "logit_extended": {
+  "n": 11299115,
+  "pr2": 0.20433066327492933,
+  "iters": 8,
+  "last_step": 5.019508323360161e-13,
+  "or": 3.929914468803627,
+  "ci": [
+   2.8238177799969257,
+   5.469272076092994
+  ],
+  "pooled_states": [
+   "FI",
+   "AE",
+   "Unknown",
+   "GU",
+   "AS",
+   "AP",
+   "MP",
+   "NA"
+  ],
+  "dropped_months": [
+   "2021-07",
+   "2020-12"
+  ]
+ }
+}
