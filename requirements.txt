@@ -1,7 +1,8 @@
-# Versions used for the results in the paper: Python 3.13, pandas 2.2, NumPy 2.4,
-# scikit-learn 1.6, statsmodels 0.15
-pandas>=2.0
-numpy>=1.24
-scikit-learn>=1.4
-statsmodels>=0.14
-matplotlib>=3.7
+# Versions used for the results in the paper: Python 3.13, polars 1.35, pyfixest 0.70, scikit-learn 1.6
+polars>=1.30
+pyfixest>=0.70
+scikit-learn>=1.6
+scipy
+numpy
+pandas
+matplotlib
