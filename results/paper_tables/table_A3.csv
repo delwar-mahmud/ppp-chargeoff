@@ -3,23 +3,24 @@ Table A3. Tests of the same-borrower design
 The two lenders' risks entered separately
 Risk of the first lender,−0.114 (0.037),−0.218 (0.059),−0.069 (0.030),0.383 (0.190)
 Risk of the second lender,0.153 (0.031),0.149 (0.041),0.140 (0.019),0.280 (0.085)
-Sum (zero if equal and opposite),0.039 (0.025),−0.069 (0.061),0.071 (0.014),0.660 (0.210)
+Sum (zero if equal and opposite),0.039 (0.025),−0.069 (0.061),0.071 (0.014),0.662 (0.212)
 Borrowers who kept their lender as the comparison
-Slope across first lenders,0.121 (0.056),–,–,–
-Slope across second lenders,0.127 (0.066),–,–,–
+"Slope, first lender held fixed",0.121 (0.056),0.131 (0.067),0.082 (0.037),0.221 (0.087)
+"Slope, second lender held fixed",0.127 (0.066),0.163 (0.088),0.075 (0.048),0.030 (0.037)
 "Next lender's risk on the first loan, first lender held fixed"
-Slope,0.282 (0.069),0.191 (0.033),–,0.026 (0.016)
+Slope,0.282 (0.069),0.191 (0.033),0.358 (0.073),0.026 (0.016)
 Change in recorded traits for each point of change in lender risk
-Failure rate predicted from recorded traits,0.0006 (0.0019),–,–,–
-Log loan amount,0.0011 (0.0006),–,–,–
-Jobs (log),−0.0011 (0.0006),–,–,–
-"Loan of exactly $20,833 (points)",0.11 (0.06),–,–,–
-"Multiple of $1,000 (points)",−0.13 (0.05),–,–,–
-"Same-borrower slope, these changes held fixed",0.138 (0.032),–,–,–
+Failure rate predicted from recorded traits,0.0006 (0.0019),−0.0027 (0.0022),0.0007 (0.0018),−0.0040 (0.0055)
+Log loan amount,0.0011 (0.0006),0.0009 (0.0006),0.0009 (0.0003),−0.0038 (0.0011)
+Jobs (log),−0.0011 (0.0006),−0.0008 (0.0003),−0.0005 (0.0003),0.0014 (0.0011)
+"Loan of exactly $20,833 (points)",0.11 (0.06),0.08 (0.05),0.07 (0.06),0.02 (0.06)
+"Multiple of $1,000 (points)",−0.13 (0.05),−0.13 (0.05),−0.07 (0.03),−0.12 (0.14)
+"Same-borrower slope, these changes held fixed",0.138 (0.032),0.177 (0.040),0.109 (0.027),0.268 (0.095)
 Error in measured lender risk
-Slope with risk from random halves,0.135 to 0.136 (0.032),–,–,–
+"Slope, risk from one random half",0.135 (0.032),0.177 (0.040),0.106 (0.027),0.274 (0.098)
+"Slope, risk from the other half",0.136 (0.032),0.178 (0.040),0.107 (0.027),0.268 (0.097)
 Share of matches that may join two different people
-Address no more often shared than by non-movers,0%,8.5%,–,–
-Non-movers weighted to movers' state and form,12%,–,–,–
-From industry codes,0%,6.7%,–,–
-"Slopes as in Table 4, with standard errors that allow for shared lenders. Shares of wrong matches compare how often movers and borrowers who kept their lender give the same address (61.9% each; 56.7% for movers not handed over; 70.5% for reweighted non-movers) or industry code (84.2%, 83.6% and 78.5%) on both loans, on the assumption that wrong matches never do."
+From addresses,0%,8%,–,29%
+"From addresses, non-movers weighted to movers' state and form",12%,17%,–,21%
+From industry codes,0%,7%,0%,13%
+"Slopes as in Table 4, with standard errors that allow for shared lenders. The last block compares how often the two loans agree. They give the same address for 61.9% of borrowers who kept their lender, 61.9% of all movers, 56.7% of those not handed over and 44.1% of those whose first lender stopped; weighted to the state and legal form of each of these groups, the first figure is 70.5%, 68.4% and 55.5%. For industry codes the shares are 83.6%, and 84.2%, 78.5%, 89.2% and 73.8% in the order of the columns. Wrong matches are assumed never to share an address and to share an industry code as often as random pairs in the same state (9%). – : does not apply, because this group is chosen on address."

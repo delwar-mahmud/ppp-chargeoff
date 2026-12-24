@@ -1,14 +1,14 @@
 Table A2. From the full file to the main sample: resolved second-draw loans
 ,Loans,Charged off (%),FinTech lender (%),Schedule C (%)
-All resolved second-draw loans,"2,818,799",–,–,–
+All resolved second-draw loans,"2,818,799",4.0,23.2,36.9
 Not used
-No usable name or ZIP code,335,–,–,–
+No usable name or ZIP code,335,2.4,13.7,14.3
 No first-draw loan under the same name and ZIP code,"747,396",2.6,12.6,38.5
 First loan still running,"10,271",18.4,36.0,41.1
 More than one first or second draw,"16,462",10.3,56.4,85.3
-Second loan not after the first,"1,454",7.4,–,–
-A lender with fewer than 100 other customers,"18,195",0.4,–,–
+Second loan not after the first,"1,454",7.4,31.9,79.1
+A lender with fewer than 100 other customers,"18,195",0.4,1.7,29.1
 Used
 Kept the same lender,"1,576,648",3.6,21.7,28.9
 Changed lender (movers),"448,038",7.2,45.3,60.9
-The rows sum to the total. Rates are for the second-draw loan. – : not tabulated.
+The rows sum to the total. Rates are for the second-draw loan.

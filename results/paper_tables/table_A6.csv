@@ -1,11 +1,14 @@
 Table A6. Moving to a lender on a FinTech list: change in the same borrower's failure rate (points)
-Movers,List in Griffin et al. (2021),Wider list
-All movers,−1.31 (0.71),0.83 (0.59)
-Lender risk held fixed,−1.65 (0.69),−0.06
-Without handed-over moves,−1.14 (0.53),0.52 (0.62)
-First lender stopped,−0.33 (0.46),−0.21
-Schedule C,−2.31 (0.90),0.71 (0.84)
-Other legal forms,−0.09 (0.47),0.95 (0.53)
-Average change in lender risk with the move (points)
-All movers,2.2,6.5
-"Controls as in Table 4. On the first list 35,203 movers went to a FinTech lender from another lender and 127,377 went the other way. Two standard errors were not tabulated. All ten lenders with the most charge-offs are on at least one of the lists."
+Movers,First list (August 2021),December 2021 list,Wider list
+All movers,−1.31 (0.71),−0.74 (0.88),0.83 (0.59)
+Lender risk held fixed,−1.65 (0.69),−1.46 (0.94),−0.06 (0.68)
+Without handed-over moves,−1.14 (0.53),−0.72 (0.63),0.52 (0.62)
+Same address,−1.52 (0.60),−0.67 (0.79),0.47 (0.52)
+First lender stopped,−0.33 (0.46),−0.22 (0.48),−0.21 (0.39)
+Schedule C,−2.31 (0.90),−1.60 (1.33),0.71 (0.84)
+Other legal forms,−0.09 (0.47),0.05 (0.48),0.95 (0.53)
+All movers
+Average change in lender risk with the move (points),2.2,4.5,6.5
+Moved to a lender on the list,"35,203","52,353","40,167"
+Moved to a lender off the list,"127,377","62,744","39,073"
+Controls as in Table 4. The December 2021 version of the list in Griffin et al. (2021) adds Lendistry and Leader Bank to the first list; the wider list also adds Customers Bank and Bluevine. All ten lenders with the most charge-offs are on at least one of the lists.

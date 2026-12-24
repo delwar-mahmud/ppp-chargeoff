@@ -4,9 +4,14 @@ Main estimate (Table 7),−0.81 (0.30) [0.34],−0.65 (0.35) [0.38]
 "Lender effects, but not lender-by-week",−1.52 (0.47) [0.50],−0.56 (0.31) [0.33]
 Loan amount held fixed,−0.94 (0.32) [0.36],−0.79 (0.38) [0.41]
 Without 24 February–9 March,−0.82 (0.31) [0.33],−0.68 (0.34) [0.37]
-Only 5 February–1 April,−1.16 (0.48) [0.55],−1.06 (0.45)
-From 1 February,−1.04 (0.39) [0.43],–
-Separate linear trends,−1.45 (0.68) [0.78],−1.41 (0.59)
+Only 5 February–1 April,−1.16 (0.48) [0.55],−1.06 (0.45) [0.49]
+From 1 February,−1.04 (0.39) [0.43],−0.97 (0.47) [0.51]
+Separate linear trends,−1.45 (0.68) [0.78],−1.41 (0.59) [0.64]
 "Placebo of 8 February, no lender effects",2.68 (0.80) [0.87],0.46 (1.18) [1.26]
 Dollars lost per loan,−269 (143) [160],−206 (69) [74]
+Loans; lenders behind the rows of Table 7
+All loans,"2,976,088; 5,144","1,669,271; 5,194"
+FinTech lenders,"1,746,520; 19","550,435; 22"
+Other lenders,"1,229,568; 5,125","1,118,836; 5,172"
+Placebo date of 8 February,"550,782; 4,853","753,959; 5,061"
 "See Table 7. The placebo compares loans before and after 8 February, using loans approved before the rule."
