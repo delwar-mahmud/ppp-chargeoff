@@ -25,6 +25,7 @@ Some lenders in the US Paycheck Protection Program (PPP) had a quarter of their 
 | `ppp_chargeoff_same_borrower.py` | First version of the test on borrowers with two lenders |
 | `ppp_chargeoff_revision.py` | The main results on borrowers with two lenders: sample flow, slopes with standard errors that allow for shared lenders, tests of the design, dollar losses, the March 2021 rule and prediction (Tables 3, 4, 6, 7, A2 to A7 and A10) |
 | `ppp_chargeoff_groups.py` | Each lender's own effect and the lender's part of the gap between groups of lenders (Table 5, Figure 2b) |
+| `ppp_chargeoff_additions.py` | The last checks: the FinTech gap with a later version of the FinTech list, the two ways to compute the standard errors, and the design tests for each group of movers (parts of Tables A2, A3, A6, A8 and A9) |
 | `make_figures.py` | Draws the three figures from `results/`. It does not need the SBA data |
 | `make_test_data.py`, `make_test_data_two_loans.py`, `make_test_data_sorting.py` | Made-up loans with known effects, to check that the code finds them |
 | `results/` | Output of the runs reported in the paper (September 2024 release). `paper_tables/` holds every table in the paper as a CSV file |
@@ -32,13 +33,14 @@ Some lenders in the US Paycheck Protection Program (PPP) had a quarter of their 
 | `figures/` | The three figures |
 | `archive/` | My earlier version of the analysis (December 2026), which used the 2023 release and asked a different question |
 
-Five notes on `results/`:
+Six notes on `results/`:
 
 - `lpm_rob_later_release.csv` holds the model on the *other* release passed as `--data2`, which here is September 2023.
 - `lender_rates.csv` is rounded to five decimals. Two large files that the scripts also write, `lender_traits.csv` and `lender_risk_other_borrowers.csv`, are left out.
 - The `two_loans` block in `mechanism_results.json` is a first version that treats two location numbers of one bank as two lenders. The paper compares lender names.
-- `shape_within.csv`, `lender_effects_groups.csv` and the two `rule_event_feb_*.csv` files are rounded; they are what the figures are drawn from.
-- `ppp_chargeoff_revision.py` and `ppp_chargeoff_groups.py` also write their full output as JSON. Those files are not here yet; the numbers the paper uses are in `paper_tables/`.
+- `revision_results.json`, `groups_results.json` and `additions_results.json` hold the full output behind Tables 3 to 7 and most of the appendix. They come from a full rerun of these steps on 24 December 2026, which gave the same figures as the first run. `sample_flow.csv` and `groups_compared.csv` hold Tables A2 and 3.
+- Files that start with `lpm_added_` belong to `ppp_chargeoff_additions.py`.
+- `resource_log.json` lists the machine, the time and the peak memory of each step in that rerun.
 
 ## The data
 
@@ -55,12 +57,13 @@ python ppp_chargeoff_same_borrower.py --data DATA_2024 --out results --work work
 python ppp_chargeoff_same_borrower.py --data DATA_2024 --out results --work work --unpaid
 python ppp_chargeoff_revision.py      --data DATA_2024 --out results --work work
 python ppp_chargeoff_groups.py        --data DATA_2024 --out results --work work
+python ppp_chargeoff_additions.py     --out results --work work
 python make_figures.py
 ```
 
 Run them in this order, because each script uses files the earlier ones write. Without the 2023 files, leave out `--data2`. The run with `--unpaid` repeats the same-borrower test with loans still running counted as unpaid.
 
-You need about 50 GB of memory for the full data. I ran everything in Google Colab (High-RAM) on 22 and 23 December 2026 with Python 3.13.
+You need about 50 GB of memory for the full data. I ran everything in Google Colab (High-RAM) on 22 to 24 December 2026 with Python 3.13. The rerun on the last day peaked at 39 GB and took 37 minutes.
 
 To try the code without the real data:
 
