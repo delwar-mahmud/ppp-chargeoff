@@ -1,0 +1,793 @@
+{
+ "flow_all_second": {
+  "n": 2818799,
+  "rate": 4.006599973960542,
+  "fintech": 23.176501765468203,
+  "schedc": 36.93257305682314
+ },
+ "errors": {
+  "all movers": {
+   "within": [
+    0.13536198694211515,
+    0.04117267798138152
+   ],
+   "across": [
+    0.40562987153694813,
+    0.055147500866629576
+   ],
+   "within_se_with_subtraction": 0.031825922975649366,
+   "within_se_without": 0.04117267798138152,
+   "across_se_with_subtraction": null,
+   "across_se_without": 0.055147500866629576,
+   "larger_version_used": true
+  },
+  "without handed over": {
+   "within": [
+    0.17727830738096356,
+    0.04024535514880201
+   ],
+   "across": [
+    0.30690784752170785,
+    0.042704766671663265
+   ],
+   "within_se_with_subtraction": 0.040245355148802,
+   "within_se_without": 0.04957597554425431,
+   "across_se_with_subtraction": 0.042704766671663265,
+   "across_se_without": 0.060632153752724786,
+   "larger_version_used": false
+  },
+  "same address": {
+   "within": [
+    0.10660674521785803,
+    0.035948090538554245
+   ],
+   "across": [
+    0.4324842107859564,
+    0.06310124837319118
+   ],
+   "within_se_with_subtraction": 0.02685269057268003,
+   "within_se_without": 0.03594809053855425,
+   "across_se_with_subtraction": null,
+   "across_se_without": 0.06310124837319118,
+   "larger_version_used": true
+  },
+  "first lender stopped": {
+   "within": [
+    0.2696802151376035,
+    0.09704065944744147
+   ],
+   "across": [
+    0.4641276351423492,
+    0.12759248821858293
+   ],
+   "within_se_with_subtraction": 0.09704065944744147,
+   "within_se_without": 0.12203616886519064,
+   "across_se_with_subtraction": 0.1275924882185829,
+   "across_se_without": 0.16121547988420626,
+   "larger_version_used": false
+  },
+  "schedule c": {
+   "within": [
+    0.13772899443286113,
+    0.0475777831236296
+   ],
+   "across": [
+    0.45973690971233355,
+    0.054622683952353514
+   ],
+   "within_se_with_subtraction": 0.03571135831776599,
+   "within_se_without": 0.0475777831236296,
+   "across_se_with_subtraction": null,
+   "across_se_without": 0.05462268395235351,
+   "larger_version_used": true
+  },
+  "other forms": {
+   "within": [
+    0.1472967993254302,
+    0.03806204492116438
+   ],
+   "across": [
+    0.24190844607527212,
+    0.03135689715948746
+   ],
+   "within_se_with_subtraction": 0.03806204492116438,
+   "within_se_without": 0.04384010626424204,
+   "across_se_with_subtraction": 0.03135689715948747,
+   "across_se_without": 0.034673326824601294,
+   "larger_version_used": false
+  },
+  "first loan approved in 2020": {
+   "within": [
+    0.16639915560337204,
+    0.038044720325726804
+   ],
+   "across": [
+    0.3901622457236943,
+    0.054111584478179126
+   ],
+   "within_se_with_subtraction": 0.038044720325726804,
+   "within_se_without": 0.058749500088582,
+   "across_se_with_subtraction": 0.05411158447817912,
+   "across_se_without": 0.0661885691063709,
+   "larger_version_used": false
+  },
+  "first loan approved in 2021": {
+   "within": [
+    0.10837731872252375,
+    0.030773881528460223
+   ],
+   "across": [
+    0.4379911847328058,
+    0.06600112170232181
+   ],
+   "within_se_with_subtraction": 0.017528544942407343,
+   "within_se_without": 0.030773881528460223,
+   "across_se_with_subtraction": null,
+   "across_se_without": 0.06600112170232181,
+   "larger_version_used": true
+  },
+  "handed over": {
+   "within": [
+    0.03685016543669276,
+    0.040568941697419814
+   ],
+   "across": [
+    0.45819099868437285,
+    0.053497676129653414
+   ],
+   "within_se_with_subtraction": 0.040568941697419814,
+   "within_se_without": 0.06152381785308757,
+   "across_se_with_subtraction": 0.053497676129653414,
+   "across_se_without": 0.0740600874197661,
+   "larger_version_used": false
+  },
+  "same platform": {
+   "within": [
+    0.10996009786498763,
+    0.03366474738870128
+   ],
+   "across": [
+    0.46135203768085803,
+    0.05156883886875744
+   ],
+   "within_se_with_subtraction": 0.01699622144982254,
+   "within_se_without": 0.03366474738870128,
+   "across_se_with_subtraction": null,
+   "across_se_without": 0.05156883886875743,
+   "larger_version_used": true
+  },
+  "without same platform or handed over": {
+   "within": [
+    0.20413539751046023,
+    0.050388212536299305
+   ],
+   "across": [
+    0.35471623401430835,
+    0.06316924414877373
+   ],
+   "within_se_with_subtraction": 0.050388212536299305,
+   "within_se_without": 0.06008146981993785,
+   "across_se_with_subtraction": 0.06316924414877373,
+   "across_se_without": 0.0688428947252906,
+   "larger_version_used": false
+  }
+ },
+ "design": {
+  "all movers": {
+   "slope across first lenders, with borrowers who kept their lender": [
+    0.1210431705806314,
+    0.05590700143901665,
+    2024686
+   ],
+   "slope across second lenders, with borrowers who kept their lender": [
+    0.12749053200424937,
+    0.06594901554903124,
+    2024686
+   ],
+   "next lender on the first loan": [
+    0.282487986475401,
+    0.06891680860494494,
+    448038
+   ],
+   "d_idx": [
+    0.0006492254547114979,
+    0.0018992455913558015
+   ],
+   "d_amt": [
+    0.0010750600574276205,
+    0.0006248073066989966
+   ],
+   "d_jobs": [
+    -0.0011484076940589496,
+    0.0005803424010338551
+   ],
+   "d_cap": [
+    0.1106829627781421,
+    0.05809501065571883
+   ],
+   "d_round": [
+    -0.12601395114721364,
+    0.05160124979823984
+   ],
+   "slope with trait changes held fixed": [
+    0.1376021918278397,
+    0.03188408641304238
+   ],
+   "random halves, d_a": [
+    0.13508792468020892,
+    0.03169699831677739
+   ],
+   "random halves, d_b": [
+    0.13601841742097584,
+    0.032124139759005015
+   ],
+   "agreement": {
+    "address": 0.6185390524910833,
+    "industry": 0.8422656113990331,
+    "address, kept": 0.6191248775884027,
+    "industry, kept": 0.8355295538382695,
+    "address, kept, reweighted": 0.7052701439633582,
+    "industry, kept, reweighted": 0.8825597067558204,
+    "wrong, address": 0.0009462147597771864,
+    "wrong, address, reweighted": 0.1229757025937297,
+    "wrong, industry": -0.008062021899547744
+   }
+  },
+  "without handed over": {
+   "slope across first lenders, with borrowers who kept their lender": [
+    0.13075723751621646,
+    0.06687433033253393,
+    1846665
+   ],
+   "slope across second lenders, with borrowers who kept their lender": [
+    0.16340826365013067,
+    0.0882526658550423,
+    1846665
+   ],
+   "next lender on the first loan": [
+    0.19106901868452608,
+    0.03298995481951737,
+    270017
+   ],
+   "d_idx": [
+    -0.002720777841403939,
+    0.002161595336434902
+   ],
+   "d_amt": [
+    0.0008647657021250771,
+    0.000565731034604169
+   ],
+   "d_jobs": [
+    -0.0007930706119252098,
+    0.00031966411711296445
+   ],
+   "d_cap": [
+    0.08162863753898794,
+    0.04681848135421471
+   ],
+   "d_round": [
+    -0.13069069816154866,
+    0.05020031011560059
+   ],
+   "slope with trait changes held fixed": [
+    0.17709867639846366,
+    0.03957549381954337
+   ],
+   "random halves, d_a": [
+    0.17673834946003794,
+    0.040265122363426574
+   ],
+   "random halves, d_b": [
+    0.17825257570214062,
+    0.04042520558968602
+   ],
+   "agreement": {
+    "address": 0.5665198857849691,
+    "industry": 0.785491283882126,
+    "address, kept": 0.6191248775884027,
+    "industry, kept": 0.8355295538382695,
+    "address, kept, reweighted": 0.6835389841578039,
+    "industry, kept, reweighted": 0.8681233507639083,
+    "wrong, address": 0.08496669041686555,
+    "wrong, address, reweighted": 0.17119593920018372,
+    "wrong, industry": 0.059888091003217014
+   }
+  },
+  "same address": {
+   "slope across first lenders, with borrowers who kept their lender": [
+    0.08197597802366459,
+    0.037051229630719856,
+    1253271
+   ],
+   "slope across second lenders, with borrowers who kept their lender": [
+    0.07498923701241972,
+    0.047872496734455025,
+    1253271
+   ],
+   "next lender on the first loan": [
+    0.3583013339122556,
+    0.07347646611210046,
+    277129
+   ],
+   "d_idx": [
+    0.0007012883309224613,
+    0.0017664874601343403
+   ],
+   "d_amt": [
+    0.0009395780789110236,
+    0.00033802305193047914
+   ],
+   "d_jobs": [
+    -0.0005402535232184294,
+    0.0003267909847167783
+   ],
+   "d_cap": [
+    0.07133176174785974,
+    0.059328723005976754
+   ],
+   "d_round": [
+    -0.07089951361640129,
+    0.03317443036463228
+   ],
+   "slope with trait changes held fixed": [
+    0.10870931166219203,
+    0.026898013487838185
+   ],
+   "random halves, d_a": [
+    0.10638090039752059,
+    0.02674544077900843
+   ],
+   "random halves, d_b": [
+    0.10712496882144135,
+    0.027063658495461808
+   ],
+   "agreement": {
+    "address": 1.0,
+    "industry": 0.8914765325895161,
+    "address, kept": 0.6191248775884027,
+    "industry, kept": 0.8355295538382695,
+    "address, kept, reweighted": 0.740615107312866,
+    "industry, kept, reweighted": 0.9028786944537194,
+    "wrong, address": -0.6151830368942224,
+    "wrong, address, reweighted": -0.35022900576285343,
+    "wrong, industry": -0.06695990404437091
+   }
+  },
+  "first lender stopped": {
+   "slope across first lenders, with borrowers who kept their lender": [
+    0.22116240226691458,
+    0.08670212089325377,
+    1603570
+   ],
+   "slope across second lenders, with borrowers who kept their lender": [
+    0.029676850614317955,
+    0.03684202194620689,
+    1603570
+   ],
+   "next lender on the first loan": [
+    0.0258693171813218,
+    0.015553289659920257,
+    26922
+   ],
+   "d_idx": [
+    -0.004031612203493802,
+    0.0054823365040998304
+   ],
+   "d_amt": [
+    -0.0037636987934104396,
+    0.0010862820789488883
+   ],
+   "d_jobs": [
+    0.001387287956684976,
+    0.0011031972982649269
+   ],
+   "d_cap": [
+    0.022023051062421962,
+    0.06481432707497385
+   ],
+   "d_round": [
+    -0.1244862899660005,
+    0.1376835626321291
+   ],
+   "slope with trait changes held fixed": [
+    0.268226914569496,
+    0.09483151135071771
+   ],
+   "random halves, d_a": [
+    0.273846208225924,
+    0.09831676451137461
+   ],
+   "random halves, d_b": [
+    0.2675085679734836,
+    0.09652230527157532
+   ],
+   "agreement": {
+    "address": 0.4408290617338979,
+    "industry": 0.7380952380952381,
+    "address, kept": 0.6191248775884027,
+    "industry, kept": 0.8355295538382695,
+    "address, kept, reweighted": 0.5551027653171511,
+    "industry, kept, reweighted": 0.8058833701863518,
+    "wrong, address": 0.2879803773174121,
+    "wrong, address, reweighted": 0.2058604473317014,
+    "wrong, industry": 0.11661384722471635
+   }
+  }
+ },
+ "later": {
+  "lenders": [
+   "American Lending Center",
+   "BSD Capital, LLC dba Lendistry",
+   "Benworth Capital",
+   "Capital One, National Association",
+   "Capital Plus Financial, LLC",
+   "Celtic Bank Corporation",
+   "Cross River Bank",
+   "DreamSpring",
+   "FC Marketplace, LLC (dba Funding Circle)",
+   "Fountainhead SBF LLC",
+   "Fundbox, Inc.",
+   "Harvest Small Business Finance, LLC",
+   "Intuit Financing Inc.",
+   "Itria Ventures LLC",
+   "Kabbage, Inc.",
+   "Leader Bank, National Association",
+   "Legacy Bank",
+   "Live Oak Banking Company",
+   "MBE Capital Partners",
+   "Newtek Small Business Finance, Inc.",
+   "Prestamos CDFI, LLC",
+   "Readycap Lending, LLC",
+   "Square Capital, LLC",
+   "WebBank"
+  ],
+  "by_group": [
+   {
+    "fintech_later": 0,
+    "n": 7840233,
+    "co": 139079,
+    "rate": 1.7739141170932036
+   },
+   {
+    "fintech_later": 1,
+    "n": 3458888,
+    "co": 503960,
+    "rate": 14.570000531962874
+   }
+  ],
+  "august_list": {
+   "term": "fintech",
+   "coef": 5.30592952784677,
+   "se": 1.6697023528008024,
+   "se_jackknife": 2.1568740884362514,
+   "lo": 2.0333129163571972,
+   "hi": 8.578546139336343,
+   "n": 11299121,
+   "G": 5625,
+   "r2": 0.08930780943979022,
+   "mean_y": 5.691053312908146
+  },
+  "december_list": {
+   "term": "fintech_later",
+   "coef": 6.898345977978557,
+   "se": 1.2885329451715235,
+   "se_jackknife": 1.525432180225222,
+   "lo": 4.372821405442371,
+   "hi": 9.423870550514742,
+   "n": 11299121,
+   "G": 5625,
+   "r2": 0.09294483708973134,
+   "mean_y": 5.691053312908146
+  },
+  "wider_list": {
+   "term": "fintech_ext",
+   "coef": 7.644244721862142,
+   "se": 1.0112627898903228,
+   "se_jackknife": 1.1991895788500868,
+   "lo": 5.662169653677109,
+   "hi": 9.626319790047175,
+   "n": 11299121,
+   "G": 5625,
+   "r2": 0.09534736551934275,
+   "mean_y": 5.691053312908146
+  },
+  "switch": {
+   "all movers, august": {
+    "switch": [
+     -1.3094152724493373,
+     0.7076892996914006
+    ],
+    "risk_held": [
+     -1.6462014076031914,
+     0.6946987043385828
+    ],
+    "change_in_risk": 2.220679526902172,
+    "to": 35203,
+    "from": 127377,
+    "n": 448038,
+    "lenders": 3338
+   },
+   "all movers, december": {
+    "switch": [
+     -0.7354731665094407,
+     0.8796981462166336
+    ],
+    "risk_held": [
+     -1.4569604900941917,
+     0.9358899588948905
+    ],
+    "change_in_risk": 4.466705187761051,
+    "to": 52353,
+    "from": 62744,
+    "n": 448038,
+    "lenders": 3338
+   },
+   "all movers, wider": {
+    "switch": [
+     0.8261271417554896,
+     0.589813817962563
+    ],
+    "risk_held": [
+     -0.05850345248166247,
+     0.677716653682832
+    ],
+    "change_in_risk": 6.483325268705958,
+    "to": 40167,
+    "from": 39073,
+    "n": 448038,
+    "lenders": 3338
+   },
+   "without handed over, august": {
+    "switch": [
+     -1.140207905188554,
+     0.5271670085343355
+    ],
+    "risk_held": [
+     -1.5250332555343926,
+     0.48454318053701356
+    ],
+    "change_in_risk": 2.0234676992106175,
+    "to": 32227,
+    "from": 60855,
+    "n": 270017,
+    "lenders": 3338
+   },
+   "without handed over, december": {
+    "switch": [
+     -0.7198547849741715,
+     0.6273250272433325
+    ],
+    "risk_held": [
+     -1.8916378714753472,
+     0.5647503800990338
+    ],
+    "change_in_risk": 5.418080369085725,
+    "to": 37790,
+    "from": 38836,
+    "n": 270017,
+    "lenders": 3338
+   },
+   "without handed over, wider": {
+    "switch": [
+     0.5180562721300459,
+     0.6216647113869275
+    ],
+    "risk_held": [
+     -0.928001100372124,
+     0.7036551657161116
+    ],
+    "change_in_risk": 7.244883446698491,
+    "to": 36342,
+    "from": 31000,
+    "n": 270017,
+    "lenders": 3338
+   },
+   "same address, august": {
+    "switch": [
+     -1.5214030684572908,
+     0.6041306088752085
+    ],
+    "risk_held": [
+     -1.5447394431621952,
+     0.5416782917493659
+    ],
+    "change_in_risk": 0.21647473962210684,
+    "to": 14292,
+    "from": 86138,
+    "n": 277129,
+    "lenders": 3194
+   },
+   "same address, december": {
+    "switch": [
+     -0.6746509600909374,
+     0.7861517887322682
+    ],
+    "risk_held": [
+     -1.1571808802080221,
+     0.8203324054307839
+    ],
+    "change_in_risk": 4.021601773907318,
+    "to": 28516,
+    "from": 25803,
+    "n": 277129,
+    "lenders": 3194
+   },
+   "same address, wider": {
+    "switch": [
+     0.46872048436732255,
+     0.518069689250689
+    ],
+    "risk_held": [
+     -0.12569503856069525,
+     0.5615573690532911
+    ],
+    "change_in_risk": 5.507787981542954,
+    "to": 15672,
+    "from": 19185,
+    "n": 277129,
+    "lenders": 3194
+   },
+   "first lender stopped, august": {
+    "switch": [
+     -0.32881722470154273,
+     0.4637204840306649
+    ],
+    "risk_held": [
+     -2.1502793298068554,
+     0.6774229740394153
+    ],
+    "change_in_risk": 5.033819648239015,
+    "to": 3795,
+    "from": 1935,
+    "n": 26922,
+    "lenders": 876
+   },
+   "first lender stopped, december": {
+    "switch": [
+     -0.22279711220041176,
+     0.482749933135345
+    ],
+    "risk_held": [
+     -2.1244545790425797,
+     0.7221055210681478
+    ],
+    "change_in_risk": 5.2231691329691605,
+    "to": 3844,
+    "from": 1850,
+    "n": 26922,
+    "lenders": 876
+   },
+   "first lender stopped, wider": {
+    "switch": [
+     -0.21336215517789092,
+     0.3897903829587842
+    ],
+    "risk_held": [
+     -2.9241885653080217,
+     0.8853400294396329
+    ],
+    "change_in_risk": 6.269349114149169,
+    "to": 4470,
+    "from": 1458,
+    "n": 26922,
+    "lenders": 876
+   },
+   "schedule c, august": {
+    "switch": [
+     -2.3062346507863505,
+     0.9009332714753158
+    ],
+    "risk_held": [
+     -2.188266212042709,
+     0.957320280892641
+    ],
+    "change_in_risk": -0.9032552251834214,
+    "to": 10143,
+    "from": 93554,
+    "n": 272848,
+    "lenders": 2638
+   },
+   "schedule c, december": {
+    "switch": [
+     -1.6008780982810364,
+     1.3335623765029618
+    ],
+    "risk_held": [
+     -2.0107660259912743,
+     1.4044520494829396
+    ],
+    "change_in_risk": 2.6815975818047204,
+    "to": 23379,
+    "from": 31387,
+    "n": 272848,
+    "lenders": 2638
+   },
+   "schedule c, wider": {
+    "switch": [
+     0.7092450629758229,
+     0.8371179832780117
+    ],
+    "risk_held": [
+     0.1481009861010757,
+     0.8455941670354532
+    ],
+    "change_in_risk": 4.101357895977515,
+    "to": 9189,
+    "from": 18508,
+    "n": 272848,
+    "lenders": 2638
+   },
+   "other forms, august": {
+    "switch": [
+     -0.09143630251715339,
+     0.46604844066926054
+    ],
+    "risk_held": [
+     -1.2140059975803528,
+     0.395371038288362
+    ],
+    "change_in_risk": 5.794445621487418,
+    "to": 25060,
+    "from": 33823,
+    "n": 175190,
+    "lenders": 3211
+   },
+   "other forms, december": {
+    "switch": [
+     0.049637659737388325,
+     0.4763851097883136
+    ],
+    "risk_held": [
+     -1.1170899284874187,
+     0.41459493437369505
+    ],
+    "change_in_risk": 6.014866361818283,
+    "to": 28974,
+    "from": 31357,
+    "n": 175190,
+    "lenders": 3211
+   },
+   "other forms, wider": {
+    "switch": [
+     0.9536535618005727,
+     0.5307570680675144
+    ],
+    "risk_held": [
+     -0.3052636613746051,
+     0.5924605767848006
+    ],
+    "change_in_risk": 7.791616196622679,
+    "to": 30978,
+    "from": 20565,
+    "n": 175190,
+    "lenders": 3211
+   }
+  }
+ },
+ "persist": {
+  "all": {
+   "b": 1.344831449714798,
+   "se": 0.18514479614006257,
+   "n": 5251560,
+   "lenders": 2422
+  },
+  "fintech, first list": {
+   "b": 1.3131629608091169,
+   "se": 0.24153413765069873,
+   "n": 2085090,
+   "lenders": 19
+  },
+  "fintech, wider list": {
+   "b": 1.1865175839578967,
+   "se": 0.2422150363469827,
+   "n": 2482846,
+   "lenders": 22
+  },
+  "neither list": {
+   "b": 0.8503020867916187,
+   "se": 0.0846056995090342,
+   "n": 2768714,
+   "lenders": 2400
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "started_utc": "2026-12-24 14:14:14",
+ "steps": [
+  {
+   "step": "packages",
+   "exit": 0,
+   "minutes": 0.05,
+   "peak_memory_gb": 0.1,
+   "cpu_minutes": 0.0
+  },
+  {
+   "step": "scripts",
+   "exit": 0,
+   "minutes": 0.02,
+   "peak_memory_gb": 0.0,
+   "cpu_minutes": 0.0
+  },
+  {
+   "step": "download",
+   "exit": 0,
+   "minutes": 0.65,
+   "peak_memory_gb": 0.0,
+   "cpu_minutes": 0.6
+  },
+  {
+   "step": "extended_1",
+   "exit": 0,
+   "minutes": 0.83,
+   "peak_memory_gb": 22.5,
+   "cpu_minutes": 3.8
+  },
+  {
+   "step": "build",
+   "exit": 0,
+   "minutes": 3.62,
+   "peak_memory_gb": 38.8,
+   "cpu_minutes": 11.4
+  },
+  {
+   "step": "slopes",
+   "exit": 0,
+   "minutes": 1.16,
+   "peak_memory_gb": 4.1,
+   "cpu_minutes": 5.2
+  },
+  {
+   "step": "assume",
+   "exit": 0,
+   "minutes": 1.01,
+   "peak_memory_gb": 6.1,
+   "cpu_minutes": 4.1
+  },
+  {
+   "step": "direct",
+   "exit": 0,
+   "minutes": 2.06,
+   "peak_memory_gb": 7.2,
+   "cpu_minutes": 2.9
+  },
+  {
+   "step": "money",
+   "exit": 0,
+   "minutes": 0.7,
+   "peak_memory_gb": 8.1,
+   "cpu_minutes": 3.3
+  },
+  {
+   "step": "rule",
+   "exit": 0,
+   "minutes": 2.44,
+   "peak_memory_gb": 14.3,
+   "cpu_minutes": 8.6
+  },
+  {
+   "step": "pred",
+   "exit": 0,
+   "minutes": 12.42,
+   "peak_memory_gb": 18.8,
+   "cpu_minutes": 30.1
+  },
+  {
+   "step": "groups",
+   "exit": 0,
+   "minutes": 1.58,
+   "peak_memory_gb": 10.8,
+   "cpu_minutes": 6.5
+  },
+  {
+   "step": "additions_flow",
+   "exit": 0,
+   "minutes": 0.01,
+   "peak_memory_gb": 0.1,
+   "cpu_minutes": 0.0
+  },
+  {
+   "step": "additions_errors",
+   "exit": 0,
+   "minutes": 0.31,
+   "peak_memory_gb": 4.4,
+   "cpu_minutes": 1.3
+  },
+  {
+   "step": "additions_design",
+   "exit": 0,
+   "minutes": 1.12,
+   "peak_memory_gb": 7.7,
+   "cpu_minutes": 4.7
+  },
+  {
+   "step": "additions_later",
+   "exit": 0,
+   "minutes": 5.61,
+   "peak_memory_gb": 13.5,
+   "cpu_minutes": 19.7
+  },
+  {
+   "step": "additions_persist",
+   "exit": 0,
+   "minutes": 2.98,
+   "peak_memory_gb": 21.4,
+   "cpu_minutes": 8.7
+  }
+ ],
+ "machine": {
+  "processors": 8,
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "memory_gb": 51.0,
+  "disk_free_gb": 242,
+  "accelerator": "none",
+  "python": "3.13.18"
+ },
+ "packages": [
+  "numpy 2.4.6",
+  "pandas 3.1.2",
+  "polars 1.35.2",
+  "pyfixest 0.70.1",
+  "scikit-learn 1.6.1",
+  "scipy 1.16.3"
+ ],
+ "files": {
+  "public_150k_plus_240930.csv": 452077279,
+  "public_up_to_150k_1_240930.csv": 413938705,
+  "public_up_to_150k_3_240930.csv": 412228470,
+  "public_up_to_150k_6_240930.csv": 411120417,
+  "public_up_to_150k_5_240930.csv": 406175547,
+  "public_up_to_150k_7_240930.csv": 405119643,
+  "public_up_to_150k_11_240930.csv": 405702746,
+  "public_up_to_150k_8_240930.csv": 410044760,
+  "public_up_to_150k_12_240930.csv": 271182004,
+  "public_up_to_150k_2_240930.csv": 412495612,
+  "public_up_to_150k_4_240930.csv": 403417859,
+  "public_up_to_150k_9_240930.csv": 406277638,
+  "public_up_to_150k_10_240930.csv": 410285658
+ },
+ "finished_utc": "2026-12-24 14:50:47",
+ "minutes": 36.6
+}
