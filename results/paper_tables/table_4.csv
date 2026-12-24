@@ -1,0 +1,15 @@
+Table 4. Lender risk and charge-off: different borrowers and the same borrower
+Movers,Borrowers,Lenders,"Rate (%), loan 1 → 2","Different borrowers, β","Same borrower, θ",Share θ/β (95% interval)
+All movers,"448,038","3,338",6.3 → 7.2,0.406 (0.055),0.135 (0.041) [0.044],33% (12 to 65)
+Same street address,"277,129","3,194",7.5 → 8.6,0.432 (0.063),0.107 (0.036) [0.042],25% (7 to 51)
+By borrower
+Schedule C,"272,848","2,638",9.0 → 9.8,0.460 (0.055),0.138 (0.048) [0.053],30% (9 to 57)
+Other legal forms,"175,190","3,211",2.1 → 3.2,0.242 (0.031),0.147 (0.038) [0.046],61% (39 to 75)
+First loan in 2020,"242,004","3,288",3.9 → 4.2,0.390 (0.054),0.166 (0.038) [0.050],43% (29 to 54)
+First loan in 2021,"206,034","1,971",9.2 → 10.8,0.438 (0.066),0.108 (0.031) [0.037],25% (9 to 50)
+By kind of move
+Handed over,"178,021",95,7.6 → 9.3,0.458 (0.053),0.037 (0.041) [0.059],8% (−9 to 27)
+Same platform,"205,473",13,8.2 → 9.9,0.461 (0.052),0.110 (0.034) [0.051],24% (9 to 41)
+Neither of these,"193,628","3,338",5.0 → 4.9,0.355 (0.063),0.204 (0.050) [0.060],58% (42 to 69)
+First lender stopped,"26,922",876,1.0 → 3.2,0.464 (0.128),0.270 (0.097) [0.122],58% (34 to 71)
+"Slopes: change in the charge-off rate, in percentage points, for each point of lender risk. β: both loans of each mover pooled, with loan amount, month, state and legal form. θ: change between the two loans, with the change in loan amount, both months, state and legal form. Standard errors in parentheses allow for borrowers who share either lender; in brackets, jackknife over lenders. Kinds of move are defined in Section 5."

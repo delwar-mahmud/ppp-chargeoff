@@ -1,0 +1,39 @@
+"Table A1. FinTech and other large lenders: type, platform and charge-off rate in two releases"
+Lender of record,Type,Platform,"Resolved loans, 2024","Rate (%), Sept 2023","Rate (%), Sept 2024"
+FinTech lenders in Griffin et al. (2021)
+Cross River Bank,Bank,"Kabbage, Bluevine","472,009",15.4,15.3
+Prestamos CDFI,Non-bank,Blueacorn,"405,444",4.2,10.8
+Harvest Small Business Finance,Non-bank,Womply,"392,915",24.9,25.2
+Capital Plus Financial,Non-bank,"Blueacorn, Womply","381,965",2.9,12.2
+Benworth Capital,Non-bank,Womply,"306,577",22.4,22.9
+Fountainhead SBF,Non-bank,Womply,"270,502",12.5,12.7
+Itria Ventures,Non-bank,–,"171,384",10.8,11.0
+Kabbage,Non-bank,Own,"166,609",18.2,20.3
+Celtic Bank,Bank,"Bluevine, Square","165,779",5.1,4.9
+WebBank,Bank,–,"118,296",4.0,4.0
+Readycap Lending,Non-bank,–,"104,596",5.1,5.9
+Square Capital,Non-bank,Own,"70,784",2.4,2.5
+MBE Capital Partners,Non-bank,–,"32,160",6.5,9.3
+DreamSpring,Non-bank,Womply,"28,282",12.3,11.7
+Newtek Small Business Finance,Non-bank,–,"26,099",4.4,4.3
+Capital One,Bank,–,"24,129",1.7,1.9
+American Lending Center,Non-bank,–,"21,601",13.7,13.1
+Intuit Financing,Non-bank,–,"17,815",4.3,4.5
+FC Marketplace (Funding Circle),Non-bank,–,"16,284",8.8,8.7
+Legacy Bank,Bank,–,"14,947",15.3,14.7
+Live Oak Banking Company,Bank,–,"14,862",0.6,0.6
+Fundbox,Non-bank,–,"13,406",7.7,7.3
+Total,,,"3,236,445",12.0,14.1
+Added in the wider list
+Customers Bank,Bank,Kabbage,"248,737",12.6,12.0
+Lendistry (BSD Capital),Non-bank,Womply,"186,177",21.4,23.5
+Leader Bank,Bank,–,"36,266",11.5,10.6
+Seven largest other lenders
+Bank of America,Bank,–,"483,262",2.0,2.1
+JPMorgan Chase Bank,Bank,–,"436,740",2.5,2.3
+Wells Fargo Bank,Bank,–,"279,861",3.7,3.5
+U.S. Bank,Bank,–,"173,492",3.1,2.9
+TD Bank,Bank,–,"132,643",3.4,3.1
+Truist Bank,Bank,–,"117,156",1.8,1.7
+PNC Bank,Bank,–,"116,222",1.8,1.9
+"Platforms: Select Subcommittee on the Coronavirus Crisis (2022) for Womply, Blueacorn and Bluevine; Kabbage (2020); Square (2021), which names lending through a bank partner in 2020. The list covers partners that a public source names, not all of them. Type is assigned by name. Lenders are matched by name to the list in the August 2021 version of Griffin et al. (2021). Three banks share the name Legacy Bank; two of them (1,249 loans) are probably not the FinTech partner, and dropping them changes nothing. The wider list also includes Bluevine Capital, which has six resolved loans as originating lender. JPMorgan Chase's two main location numbers are combined."

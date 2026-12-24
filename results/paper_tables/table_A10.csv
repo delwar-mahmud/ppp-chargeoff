@@ -1,0 +1,11 @@
+Table A10. Predicting charge-off from the application
+Model and test,Area under ROC curve,Failures found in riskiest tenth (%),Failure rate in riskiest tenth (%)
+"30% of borrowers held out (3,391,423 loans, 5.7% failed)"
+"Simple rule: legal form, $20,833, year",0.754,29.9,17.0
+"Gradient boosting, application only",0.851,46.6,26.4
+Gradient boosting with lender,0.877,50.6,28.7
+Harder tests of gradient boosting
+Lenders not seen in training (5.7% failed),0.842,42.6,24.3
+"Trained on 2020, tested on 2021 (8.3% failed)",0.687,24.8,20.5
+"Trained to February 2021, tested on later loans (11.0% failed)",0.668,18.3,20.1
+"A random ranking scores 0.5 and finds 10% of failures in any tenth. Unseen lenders: all 11,299,121 loans by five-fold cross-validation with whole lenders held out; the last two rows use 6,208,458 and 4,123,160 loans."

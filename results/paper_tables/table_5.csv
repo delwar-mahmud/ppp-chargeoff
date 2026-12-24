@@ -1,0 +1,10 @@
+Table 5. The lender's part of the gap between groups of lenders (percentage points)
+,Ten lenders against all others,Risk of 3 points or more against the rest,Riskiest quarter of lending against the safest
+Gap in the charge-off rate,10.80,10.98,12.16
+Lender's part (standard error); share of the gap
+Main estimate,−0.13 (0.57); −1%,0.46 (0.51); 4%,1.81 (0.44); 15%
+Finer month paths,0.11 (0.45); 1%,0.70 (0.39); 6%,2.04 (0.35); 17%
+"Kept-lender comparison, second lenders",0.30 (0.76); 3%,0.87 (0.70); 8%,2.19 (0.67); 18%
+"Kept-lender comparison, first lenders",−0.83 (0.68); −8%,−0.15 (0.66); −1%,0.84 (0.69); 7%
+Without handed-over or same-platform moves,0.55 (0.56); 5%,1.16 (0.44); 11%,2.45 (0.47); 20%
+"Both loans of two-loan borrowers. The ten lenders with the most charge-offs are Cross River, Harvest, Benworth, Capital Plus, Prestamos, Lendistry, Fountainhead, Kabbage, Customers Bank and Itria. Main estimate: controls of Table 4. Finer month paths: an effect for each pair of months within Schedule C and other borrowers. Kept-lender comparison: movers against borrowers who stayed with the same first lender (which gives second lenders' effects) or the same second lender (first lenders' effects)."

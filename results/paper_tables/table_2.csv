@@ -1,0 +1,14 @@
+"Table 2. Lender, borrower and loan traits and the chance of charge-off (percentage points)"
+,(1) All lenders,(2) Within lender,"(3) Within lender, month and county"
+FinTech lender,5.31 (1.67) [2.16],–,–
+Sole proprietor,2.41 (0.48),2.02 (0.46),1.81 (0.39)
+Self-employed individual,5.38 (1.26),2.35 (0.90),2.07 (0.83)
+Independent contractor,2.01 (0.81),0.72 (0.66),0.38 (0.59)
+"Loan of exactly $20,833",2.68 (0.81),1.53 (0.48),1.43 (0.44)
+"Multiple of $1,000",1.39 (0.60),1.68 (0.57),1.55 (0.52)
+Second draw,−3.16 (0.75),−3.68 (0.68),−3.81 (0.83)
+Low- or moderate-income area,1.83 (0.23),1.47 (0.23),1.32 (0.21)
+New business,1.67 (0.54),1.75 (0.55),1.67 (0.56)
+R²,0.089,0.120,0.128
+Loans,"11,299,121","11,299,094","11,295,802"
+"Linear probability models; the outcome is 100 if the loan was charged off. Standard errors clustered by lender in parentheses; jackknife in brackets. Reference groups: corporations, existing businesses. All columns include the other traits listed in Section 4, month and industry; columns 1 and 2 include state."

@@ -1,0 +1,16 @@
+Table 7. Change after 4 March 2021 for Schedule C borrowers relative to small companies
+Outcome or comparison,First-draw loans,Second-draw loans
+Charge-off (points)
+Only week effects,1.69 (2.03) [2.16],–
+"Week, state, form and industry effects",−1.10 (1.10) [1.16],0.37 (1.41)
+Same lender and week (main),−0.81 (0.30) [0.34],−0.65 (0.35) [0.38]
+  FinTech lenders,−1.72 (0.79) [1.11],−1.49 (1.08) [1.46]
+  Other lenders,−0.46 (0.13) [0.13],−0.35 (0.23) [0.25]
+Placebo date of 8 February,1.55 (0.70) [0.80],0.90 (0.29) [0.31]
+Loan size
+"Loan of exactly $20,833 (points)",5.32 (2.07) [2.23],8.28 (0.78) [0.82]
+Log loan amount,0.156 (0.029) [0.030],0.379 (0.027)
+Average charge-off rate (%) and loans
+All; FinTech; other lenders,12.6; 17.4; 5.6,5.6; –; –
+Loans; lenders,"2,976,088; 5,144","1,669,271; 5,194"
+"Loans approved 11 January–31 May 2021. The main model has lender-by-week, lender-by-group, legal form, state and industry effects. Standard errors clustered by lender in parentheses; jackknife in brackets. The groups were not moving together before the rule (placebo), so none of these is an estimate of its effect. More variants are in Table A7."
